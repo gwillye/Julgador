@@ -3,7 +3,7 @@
 > An AI "judge" that **automatically reviews suspicious tax classifications** and audits existing classifier models over the Brazilian NCM tax code.
 
 ## 🌎 Real-world context
-Developed as **Data Scientist at AZ Tecnologia**, working at the **Special IT Coordination (COTIN) of the Mato Grosso do Sul State Government**, 2025–2026. The state processes a huge daily volume of invoices and must detect tax fraud; COTIN holds **180M+ products** classified across the 96 NCM chapters, with no efficient way to automatically validate wrong classifications or catch errors in complex cases (a slow, costly manual process).
+Developed as **Data Scientist for a state government tax authority**, 2025–2026. The authority processes a huge daily volume of invoices and must detect tax fraud; it holds **180M+ products** classified across the 96 NCM chapters, with no efficient way to automatically validate wrong classifications or catch errors in complex cases (a slow, costly manual process).
 
 ## 🧠 Approach
 - An **AI Agent** combining Machine Learning with an **LLM (Ollama Gemma 2:27B)**.
